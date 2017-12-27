@@ -18,7 +18,7 @@ Developers around the world are welcome to contribute, modify, bug fix Titan Hea
 4) Add ability to represent Health Data(like weight, WBC count,etc ) in graph. X-axis = Data Value, Y-Axis= Date/Month.
 
 
-**### Branches Detail:**
+###** Branches Detail:**
 
 **Beta-Channel:** Beta Branch is available for all contributors & developers to modify & sync your work. 
 
