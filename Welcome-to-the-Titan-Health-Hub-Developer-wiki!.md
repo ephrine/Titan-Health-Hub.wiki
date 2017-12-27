@@ -1,5 +1,3 @@
-# Welcome to the Titan-Health-Hub Developer wiki!
-
 ### Titan-Health-Hub
 Health Data Management App
 
