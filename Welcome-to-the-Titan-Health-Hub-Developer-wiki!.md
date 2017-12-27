@@ -9,7 +9,7 @@ Titan Health Hub can Create, Organised, Store your Health Data all in one place.
 For Developers:
 --------------------
 
-Developers around the world are welcome to contribute, modify, bug fix Titan Health Hub. People who have contributed to build & bug fix app will be given credit in app credit section.
+Developers around the world are welcome to contribute, modify, bug fix Titan Health Hub. People who have contributed to build & bug fix app will be given credit in app credit section. When pushing your commit, always push it on [Beta-Channel](https://github.com/ephrine/Titan-Health-Hub/tree/Beta-Branch) . **Do not apply any changes to Master Branch without permission.**
 
 * To-Do List:
 1) Add PDF File Preview after downloading it.
