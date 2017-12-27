@@ -16,3 +16,12 @@ Developers around the world are welcome to contribute, modify, bug fix Titan Hea
 2) Add New Special section for doctors to send health records to other users.
 3) Add Mensural cycle monitor.
 4) Add ability to represent Health Data(like weight, WBC count,etc ) in graph. X-axis = Data Value, Y-Axis= Date/Month.
+
+
+* Branches Detail:
+
+**Beta-Channel:** Beta Branch is available for all contributors & developers to modify & sync your work. 
+
+**Main-Version:** This Branch contains Source Code for Stable Version App which is Available on Google Play Store. Only Admins can modify this Branch.
+
+**Master Branch:**  This is main branch in which only Admins can make changes & modifications. Source Code includes new experimental features which will be soon available in final build(Main-Version).
