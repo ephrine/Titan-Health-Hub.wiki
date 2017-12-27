@@ -13,6 +13,8 @@ More Awesome Features will be added soon !!!!
 
 Developers around the world are welcome to contribute, modify, bug fix Titan Health Hub. People who have contributed to build & bug fix app will be given credit in app credit section.
 
-<a href='https://play.google.com/store/apps/details?id=devesh.ephrine.health.hub&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
-
-
+* To-Do
+1) Add PDF File Preview after downloading it.
+2) Add New Special section for doctors to send health records to other users.
+3) Add Mensural cycle monitor.
+4) Add ability to represent Health Data(like weight, WBC count,etc ) in graph. X-axis = Data Value, Y-Axis= Date/Month.
